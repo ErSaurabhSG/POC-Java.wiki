@@ -1,1 +1,2 @@
-Welcome to the POC-Java wiki!
+#JAVA POC Wiki-Page
+> related docs only
